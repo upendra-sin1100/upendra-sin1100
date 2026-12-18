@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="256" viewBox="0 0 580 256" fill="none">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="60%" stop-color="#130d24"/>
+      <stop offset="100%" stop-color="#0d1117"/>
+    </linearGradient>
+    <linearGradient id="accentBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7c3aed"/>
+      <stop offset="50%" stop-color="#a78bfa"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="areaGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0.02"/>
+    </linearGradient>
+  </defs>
+  <rect width="580" height="256" rx="14" fill="url(#cardBg)" stroke="#7c3aed" stroke-opacity="0.35"/>
+  <rect x="24" y="18" width="4" height="18" rx="2" fill="url(#accentBar)"/>
+  <text x="36" y="32" font-family="'Segoe UI', system-ui, sans-serif" font-size="14.5" font-weight="700" fill="#e9d5ff">Engineering &amp; Research Telemetry</text>
+  <text x="556" y="32" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10.5" fill="#7c3aed">GitHub + HF Hub</text>
+  <rect x="24" y="56" width="260" height="50" rx="8" fill="#161229" stroke="#7c3aed" stroke-opacity="0.24"/>
+  <rect x="24" y="65" width="3" height="32" rx="1.5" fill="#a78bfa"/>
+  <text x="36" y="74" font-family="'Segoe UI', system-ui, sans-serif" font-size="10.5" fill="#9ca3af">Contributions (12m)</text>
+  <text x="274" y="74" text-anchor="end" font-family="'Segoe UI', system-ui, sans-serif" font-size="10" fill="#a78bfa">48 active days</text>
+  <text x="36" y="95" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="13.5" font-weight="700" fill="#f3f4f6">228</text>
+  <rect x="296" y="56" width="260" height="50" rx="8" fill="#161229" stroke="#7c3aed" stroke-opacity="0.24"/>
+  <rect x="296" y="65" width="3" height="32" rx="1.5" fill="#34d399"/>
+  <text x="308" y="74" font-family="'Segoe UI', system-ui, sans-serif" font-size="10.5" fill="#9ca3af">Longest / Current Streak</text>
+  <text x="546" y="74" text-anchor="end" font-family="'Segoe UI', system-ui, sans-serif" font-size="10" fill="#34d399">Peak: 34 on Oct 30</text>
+  <text x="308" y="95" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="13.5" font-weight="700" fill="#f3f4f6">3d / 2d</text>
+  <rect x="24" y="114" width="260" height="50" rx="8" fill="#161229" stroke="#7c3aed" stroke-opacity="0.24"/>
+  <rect x="24" y="123" width="3" height="32" rx="1.5" fill="#38bdf8"/>
+  <text x="36" y="132" font-family="'Segoe UI', system-ui, sans-serif" font-size="10.5" fill="#9ca3af">GitHub Repositories</text>
+  <text x="274" y="132" text-anchor="end" font-family="'Segoe UI', system-ui, sans-serif" font-size="10" fill="#38bdf8">2 stars · 10 followers</text>
+  <text x="36" y="153" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="13.5" font-weight="700" fill="#f3f4f6">12</text>
+  <rect x="296" y="114" width="260" height="50" rx="8" fill="#161229" stroke="#7c3aed" stroke-opacity="0.24"/>
+  <rect x="296" y="123" width="3" height="32" rx="1.5" fill="#fbbf24"/>
+  <text x="308" y="132" font-family="'Segoe UI', system-ui, sans-serif" font-size="10.5" fill="#9ca3af">Hugging Face Hub</text>
+  <text x="546" y="132" text-anchor="end" font-family="'Segoe UI', system-ui, sans-serif" font-size="10" fill="#fbbf24">257+ model downloads</text>
+  <text x="308" y="153" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="13.5" font-weight="700" fill="#f3f4f6">4 Models · 1 Space</text>
+  <rect x="24" y="172" width="260" height="50" rx="8" fill="#161229" stroke="#7c3aed" stroke-opacity="0.24"/>
+  <rect x="24" y="181" width="3" height="32" rx="1.5" fill="#f472b6"/>
+  <text x="36" y="190" font-family="'Segoe UI', system-ui, sans-serif" font-size="10.5" fill="#9ca3af">Published Research</text>
+  <text x="274" y="190" text-anchor="end" font-family="'Segoe UI', system-ui, sans-serif" font-size="10" fill="#f472b6">IIP Vol.6 · IJAMRED</text>
+  <text x="36" y="211" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="13.5" font-weight="700" fill="#f3f4f6">2 Papers</text>
+  <rect x="296" y="172" width="260" height="50" rx="8" fill="#161229" stroke="#7c3aed" stroke-opacity="0.24"/>
+  <rect x="296" y="181" width="3" height="32" rx="1.5" fill="#c4b5fd"/>
+  <text x="308" y="190" font-family="'Segoe UI', system-ui, sans-serif" font-size="10.5" fill="#9ca3af">Core Focus</text>
+  <text x="546" y="190" text-anchor="end" font-family="'Segoe UI', system-ui, sans-serif" font-size="10" fill="#c4b5fd">From-scratch pretraining &amp; APIs</text>
+  <text x="308" y="211" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="13.5" font-weight="700" fill="#f3f4f6">LLMs + Full-Stack</text>
+  <text x="556" y="242" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="9.5" fill="#6b7280">synced 2026-12-18 UTC</text>
+</svg>
