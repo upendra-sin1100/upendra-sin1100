@@ -23,7 +23,7 @@
   <rect x="24" y="65" width="3" height="32" rx="1.5" fill="#a78bfa"/>
   <text x="36" y="74" font-family="'Segoe UI', system-ui, sans-serif" font-size="10.5" fill="#9ca3af">Contributions (12m)</text>
   <text x="274" y="74" text-anchor="end" font-family="'Segoe UI', system-ui, sans-serif" font-size="10" fill="#a78bfa">48 active days</text>
-  <text x="36" y="95" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="13.5" font-weight="700" fill="#f3f4f6">228</text>
+  <text x="36" y="95" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="13.5" font-weight="700" fill="#f3f4f6">230</text>
   <rect x="296" y="56" width="260" height="50" rx="8" fill="#161229" stroke="#7c3aed" stroke-opacity="0.24"/>
   <rect x="296" y="65" width="3" height="32" rx="1.5" fill="#34d399"/>
   <text x="308" y="74" font-family="'Segoe UI', system-ui, sans-serif" font-size="10.5" fill="#9ca3af">Longest / Current Streak</text>
@@ -49,5 +49,5 @@
   <text x="308" y="190" font-family="'Segoe UI', system-ui, sans-serif" font-size="10.5" fill="#9ca3af">Core Focus</text>
   <text x="546" y="190" text-anchor="end" font-family="'Segoe UI', system-ui, sans-serif" font-size="10" fill="#c4b5fd">From-scratch pretraining &amp; APIs</text>
   <text x="308" y="211" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="13.5" font-weight="700" fill="#f3f4f6">LLMs + Full-Stack</text>
-  <text x="556" y="242" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="9.5" fill="#6b7280">synced 2026-12-18 UTC</text>
+  <text x="556" y="242" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="9.5" fill="#6b7280">synced 2026-12-19 UTC</text>
 </svg>
